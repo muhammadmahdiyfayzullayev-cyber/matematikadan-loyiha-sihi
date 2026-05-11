@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kun Tartibi Diagrammasi</title>
+
+  <style>
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f0f4f8;
+      font-family: Arial, sans-serif;
+      color: #222;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px;
+      background: white;
+      margin-top: 30px;
+      margin-bottom: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #0d47a1;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #1565c0;
+      margin-top: 40px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table th,
+    table td {
+      border: 2px solid #1976d2;
+      padding: 12px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    table th {
+      background: #1976d2;
+      color: white;
+    }
+
+    .diagram-box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      margin-top: 40px;
+    }
+
+    .pie {
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: conic-gradient(
+        #1565c0 0deg 135deg,
+        #ef6c00 135deg 180deg,
+        #2e7d32 180deg 225deg,
+        #c2185b 225deg 255deg,
+        #6a1b9a 255deg 285deg,
+        #5d4037 285deg 300deg,
+        #f9a825 300deg 345deg,
+        #546e7a 345deg 360deg
+      );
+
+      border: 8px solid white;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+
+    .legend {
+      margin-top: 30px;
+      width: 500px;
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      margin: 12px 0;
+      font-size: 18px;
+    }
+
+    .color {
+      width: 25px;
+      height: 25px;
+      margin-right: 15px;
+      border-radius: 5px;
+    }
+
+    .c1 { background: #1565c0; }
+    .c2 { background: #ef6c00; }
+    .c3 { background: #2e7d32; }
+    .c4 { background: #c2185b; }
+    .c5 { background: #6a1b9a; }
+    .c6 { background: #5d4037; }
+    .c7 { background: #f9a825; }
+    .c8 { background: #546e7a; }
+
+    .formula {
+      background: #e3f2fd;
+      padding: 15px;
+      border-left: 6px solid #1976d2;
+      margin-top: 20px;
+      font-size: 20px;
+    }
+
+    .xulosa {
+      background: #f5f5f5;
+      padding: 20px;
+      border-radius: 15px;
+      margin-top: 20px;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Matematikadan loyiha ishi</h1>
+    <h1>Kun tartibini doiraviy diagrammada tasvirlash</h1>
+
+    <h2>1. Kirish</h2>
+
+    <p>
+      Kun tartibi insonning bir kun davomida qiladigan ishlari va vaqt taqsimotidir.
+      Vaqtni to‘g‘ri rejalashtirish insonning samarali ishlashi uchun juda muhim.
+      Ushbu loyiha ishida men o‘zimning kun tartibimni doiraviy diagramma yordamida tasvirladim.
+    </p>
+
+    <h2>2. Kun tartibi jadvali</h2>
+
+    <table>
+      <tr>
+        <th>Faoliyat</th>
+        <th>Soat</th>
+      </tr>
+
+      <tr>
+        <td>Uxlash</td>
+        <td>9 soat</td>
+      </tr>
+
+      <tr>
+        <td>Kompyuter va telefon</td>
+        <td>3 soat</td>
+      </tr>
+
+      <tr>
+        <td>Ovqatlanish</td>
+        <td>3 soat</td>
+      </tr>
+
+      <tr>
+        <td>Kitob o‘qish va dars qilish</td>
+        <td>2 soat</td>
+      </tr>
+
+      <tr>
+        <td>Onamga yordam</td>
+        <td>2 soat</td>
+      </tr>
+
+      <tr>
+        <td>Jismoniy mashq</td>
+        <td>1 soat</td>
+      </tr>
+
+      <tr>
+        <td>Bo‘sh vaqt</td>
+        <td>3 soat</td>
+      </tr>
+
+      <tr>
+        <td>Yuvinish va tozalanish</td>
+        <td>1 soat</td>
+      </tr>
+
+    </table>
+
+    <h2>3. Matematik hisoblash</h2>
+
+    <div class="formula">
+      Formula: (Vaqt ÷ 24) × 360°
+    </div>
+
+    <p>
+      Uxlash: (9 ÷ 24) × 360 = 135°<br>
+      Kompyuter va telefon: (3 ÷ 24) × 360 = 45°<br>
+      Ovqatlanish: (3 ÷ 24) × 360 = 45°<br>
+      Kitob o‘qish va dars qilish: (2 ÷ 24) × 360 = 30°<br>
+      Onamga yordam: (2 ÷ 24) × 360 = 30°<br>
+      Jismoniy mashq: (1 ÷ 24) × 360 = 15°<br>
+      Bo‘sh vaqt: (3 ÷ 24) × 360 = 45°<br>
+      Yuvinish va tozalanish: (1 ÷ 24) × 360 = 15°
+    </p>
+
+    <h2>4. Doiraviy diagramma</h2>
+
+    <div class="diagram-box">
+
+      <div class="pie"></div>
+
+      <div class="legend">
+
+        <div class="item">
+          <div class="color c1"></div>
+          Uxlash — 9 soat
+        </div>
+
+        <div class="item">
+          <div class="color c2"></div>
+          Kompyuter va telefon — 3 soat
+        </div>
+
+        <div class="item">
+          <div class="color c3"></div>
+          Ovqatlanish — 3 soat
+        </div>
+
+        <div class="item">
+          <div class="color c4"></div>
+          Kitob o‘qish va dars qilish — 2 soat
+        </div>
+
+        <div class="item">
+          <div class="color c5"></div>
+          Onamga yordam — 2 soat
+        </div>
+
+        <div class="item">
+          <div class="color c6"></div>
+          Jismoniy mashq — 1 soat
+        </div>
+
+        <div class="item">
+          <div class="color c7"></div>
+          Bo‘sh vaqt — 3 soat
+        </div>
+
+        <div class="item">
+          <div class="color c8"></div>
+          Yuvinish va tozalanish — 1 soat
+        </div>
+
+      </div>
+
+    </div>
+
+    <h2>5. Xulosa</h2>
+
+    <div class="xulosa">
+      Ushbu loyiha ishida men kun tartibimni matematik usulda tahlil qildim va
+      doiraviy diagramma orqali tasvirladim. Diagramma yordamida vaqtning qaysi
+      qismi qaysi faoliyatga sarflanishi aniq ko‘rinadi.
+
+      Bu loyiha menga vaqtni rejalashtirish, diagramma yasash
+      yordamida kunni togri taqsimlashni o‘rgatdi.
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+
